@@ -21,7 +21,6 @@ RUN cd frontend && npm run build
 
 # Copy backend
 COPY backend/ backend/
-COPY Procfile .
 
 # Create runtime dirs
 RUN mkdir -p backend/uploads backend/outputs backend/jobs
