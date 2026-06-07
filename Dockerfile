@@ -24,7 +24,7 @@ COPY backend/ backend/
 
 # Copy start script
 COPY start.sh .
-RUN chmod +x start.sh
+RUN sed -i 's/\r$//' start.sh && chmod +x start.sh
 
 # Create runtime dirs
 RUN mkdir -p backend/uploads backend/outputs backend/jobs
