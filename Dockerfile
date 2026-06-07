@@ -22,9 +22,14 @@ RUN cd frontend && npm run build
 # Copy backend
 COPY backend/ backend/
 
+# Copy start script
+COPY start.sh .
+RUN chmod +x start.sh
+
 # Create runtime dirs
 RUN mkdir -p backend/uploads backend/outputs backend/jobs
 
 EXPOSE 8000
 
-CMD uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8000}
+ENTRYPOINT ["/bin/bash"]
+CMD ["start.sh"]
