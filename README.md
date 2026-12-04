@@ -2,6 +2,11 @@
 
 Aplicación Full-Stack para automatizar la limpieza, filtrado y clasificación masiva de keywords SEO con Inteligencia Artificial (Google Gemini). Ideal para procesar exportaciones de SEMrush, Ahrefs u otras herramientas con miles de filas.
 
+## Capturas
+
+![Vista 1](docs/shot-1.png)
+
+
 ## Arquitectura
 
 - **Backend:** FastAPI (Python) — Procesamiento asíncrono en segundo plano con chunking inteligente.
