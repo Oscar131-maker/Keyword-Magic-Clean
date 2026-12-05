@@ -6,7 +6,6 @@ Aplicación Full-Stack para automatizar la limpieza, filtrado y clasificación m
 
 ![Vista 1](docs/shot-1.png)
 
-
 ## Arquitectura
 
 - **Backend:** FastAPI (Python) — Procesamiento asíncrono en segundo plano con chunking inteligente.
